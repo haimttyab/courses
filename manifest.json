@@ -1,6 +1,6 @@
 {
-  "name": "קורסי מתמטיקה — פורטל שיעורים",
-  "short_name": "מתמטיקה",
+  "name": "הקורסים שלי",
+  "short_name": "הקורסים שלי",
   "description": "פורטל שיעורי מתמטיקה לכיתות ז׳–י״א מסונכרן עם Google Drive",
   "start_url": "/courses/",
   "scope": "/courses/",
